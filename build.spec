@@ -50,7 +50,6 @@ a = Analysis(
         # 测试框架
         'pytest', 'unittest',
         # 未使用的 PySide6 模块
-        'PySide6.QtOpenGL', 'PySide6.QtOpenGLWidgets',
         'PySide6.QtSvg', 'PySide6.QtSvgWidgets',
         'PySide6.QtTest', 'PySide6.QtXml',
         'PySide6.QtMultimedia', 'PySide6.QtMultimediaWidgets',
